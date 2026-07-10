@@ -45,7 +45,6 @@ valueInput.addEventListener('input', () => {
 	progress.setValue(valueInput.value)
 })
 
-valueInput.addEventListener('change', updateValue)
 valueInput.addEventListener('blur', updateValue)
 
 animatedInput.addEventListener('change', () => {
