@@ -29,6 +29,14 @@ function updateValue() {
 	progress.setValue(value)
 }
 
+valueInput.addEventListener('keydown', event => {
+	const blockedKeys = ['e', 'E', '+', '-', '.']
+
+	if (blockedKeys.includes(event.key)) {
+		event.preventDefault()
+	}
+})
+
 valueInput.addEventListener('input', () => {
 	if (valueInput.value === '') {
 		return

@@ -102,7 +102,7 @@ export class Progress {
 			return 0
 		}
 
-		return Math.min(100, Math.max(0, numericValue))
+		return Math.round(Math.min(100, Math.max(0, numericValue)))
 	}
 
 	#readRadius() {
