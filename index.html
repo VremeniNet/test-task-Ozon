@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Progress</title>
+
+		<link rel="stylesheet" href="./styles.css" />
+	</head>
+
+	<body>
+		<main class="page">
+			<section class="progress-demo" aria-labelledby="progress-title">
+				<h1 class="progress-demo__title" id="progress-title">Progress</h1>
+
+				<div class="progress-demo__content">
+					<div
+						class="progress"
+						id="progress"
+						role="progressbar"
+						aria-label="Текущий прогресс"
+						aria-valuemin="0"
+						aria-valuemax="100"
+						aria-valuenow="60"
+					>
+						<svg class="progress__svg" viewBox="0 0 120 120" aria-hidden="true">
+							<circle class="progress__track" cx="60" cy="60" r="52" />
+
+							<circle class="progress__value" cx="60" cy="60" r="52" />
+						</svg>
+					</div>
+
+					<form class="controls" id="controls">
+						<div class="controls__row">
+							<input
+								class="controls__value"
+								id="progress-value"
+								name="value"
+								type="number"
+								min="0"
+								max="100"
+								value="60"
+								inputmode="numeric"
+								aria-label="Значение прогресса"
+							/>
+
+							<label class="controls__label" for="progress-value">
+								Value
+							</label>
+						</div>
+
+						<div class="controls__row">
+							<label class="switch">
+								<input
+									class="switch__input"
+									id="progress-animated"
+									name="animated"
+									type="checkbox"
+								/>
+
+								<span class="switch__control" aria-hidden="true"></span>
+								<span class="switch__label">Animate</span>
+							</label>
+						</div>
+
+						<div class="controls__row">
+							<label class="switch">
+								<input
+									class="switch__input"
+									id="progress-hidden"
+									name="hidden"
+									type="checkbox"
+								/>
+
+								<span class="switch__control" aria-hidden="true"></span>
+								<span class="switch__label">Hide</span>
+							</label>
+						</div>
+					</form>
+				</div>
+			</section>
+		</main>
+
+		<script type="module" src="./src/app.js"></script>
+	</body>
+</html>
