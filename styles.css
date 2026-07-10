@@ -64,6 +64,13 @@ input {
 .progress {
 	width: 120px;
 	height: 120px;
+
+	opacity: 1;
+	visibility: visible;
+
+	transition:
+		opacity 180ms ease,
+		visibility 180ms ease;
 }
 
 .progress__svg {
@@ -87,6 +94,27 @@ input {
 .progress__value {
 	stroke: #005cff;
 	stroke-linecap: round;
+	transition: stroke-dashoffset 240ms ease;
+}
+
+.progress--animated {
+	animation: progress-rotation 1.4s linear infinite;
+}
+
+.progress--hidden {
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+}
+
+@keyframes progress-rotation {
+	from {
+		transform: rotate(0deg);
+	}
+
+	to {
+		transform: rotate(360deg);
+	}
 }
 
 .controls {
